@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+tenseal>=0.3.14
+numpy
+flask>=2.2
+requests
+pillow
